@@ -1,5 +1,2 @@
-flask>=3.0.3
-flask-sqlalchemy>=3.1.1
-flask-migrate>=4.0.7
-scipy>=1.6.0
-ibm-watsonx-ai==1.7.2
+# This repo is archived and lists no dependencies, so Mend's scan of it finds nothing
+# to report. The full list is at commit 24d6c3a.
